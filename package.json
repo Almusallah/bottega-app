@@ -1,0 +1,17 @@
+{
+  "name": "bottega",
+  "version": "0.1.0",
+  "description": "Bottega — il marketplace dei piccoli produttori italiani. Agricoltori e artigiani vendono online, con routing automatico del corriere in base alla copertura di zona.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bottega — Il marketplace degli agricoltori e artigiani italiani</title>
+  <meta name="description" content="Bottega porta i piccoli produttori italiani online, con il corriere scelto automaticamente in base alla copertura della zona di consegna." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <div class="announce" data-i18n="announce">Spedizione intelligente: il corriere giusto per ogni CAP d'Italia — anche l'ultima frazione</div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">B</span>
+        <span class="brand-text">Bottega<small data-i18n="brand_sub">agricoltori &amp; artigiani d'Italia</small></span>
+      </a>
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="text" data-i18n-ph="search_ph" placeholder="Cerca prodotti, produttori, territori…" />
+      </div>
+      <nav class="nav-actions">
+        <button class="btn ghost" id="langBtn" title="Switch language">EN</button>
+        <button class="btn ghost" id="sellBtn" data-i18n="sell_btn">Vendi su Bottega</button>
+        <button class="btn cart-btn" id="cartBtn">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 7h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span data-i18n="cart">Carrello</span>
+          <span class="cart-badge" id="cartBadge" style="display:none">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow" data-i18n="hero_eyebrow">Made in Italy autentico</div>
+        <h1 data-i18n="hero_h1">La bottega dei borghi, <em>a casa tua.</em></h1>
+        <p data-i18n="hero_p">Ogni prodotto ha un volto, un borgo, una storia. Bottega dà ai piccoli agricoltori e artigiani un canale di vendita nazionale — e sceglie <b>automaticamente</b> il corriere giusto per la tua zona.</p>
+        <div class="hero-cta">
+          <a href="#catalogo" class="btn terra big" data-i18n="hero_cta1">Scopri i prodotti</a>
+          <button class="btn outline big" id="heroSell" data-i18n="hero_cta2">Apri la tua bottega</button>
+        </div>
+        <div class="hero-badges">
+          <span data-i18n="badge1">📯 Ogni CAP d'Italia</span>
+          <span data-i18n="badge2">❄️ Catena del freddo</span>
+          <span data-i18n="badge3">🚲 Km0 in giornata</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 420" class="hills">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f8e9c9"/><stop offset="1" stop-color="#f0d5a2"/>
+            </linearGradient>
+            <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8aa571"/><stop offset="1" stop-color="#5f7f4e"/>
+            </linearGradient>
+            <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4e6f45"/><stop offset="1" stop-color="#39543a"/>
+            </linearGradient>
+            <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2c4634"/><stop offset="1" stop-color="#1c3126"/>
+            </linearGradient>
+          </defs>
+          <rect width="520" height="420" rx="26" fill="url(#sky)"/>
+          <circle cx="405" cy="84" r="40" fill="#e8b64c"/>
+          <path d="M0 240 Q130 150 260 225 T520 210 V420 H0 Z" fill="url(#h1)"/>
+          <path d="M0 300 Q160 210 320 285 T520 270 V420 H0 Z" fill="url(#h2)"/>
+          <path d="M0 360 Q180 290 360 350 T520 330 V420 H0 Z" fill="url(#h3)"/>
+          <g fill="#243c2c">
+            <ellipse cx="118" cy="242" rx="7" ry="26"/><rect x="116" y="262" width="4" height="12"/>
+            <ellipse cx="146" cy="252" rx="6" ry="22"/><rect x="144" y="270" width="4" height="10"/>
+            <ellipse cx="352" cy="238" rx="7" ry="25"/><rect x="350" y="258" width="4" height="12"/>
+            <ellipse cx="380" cy="248" rx="5" ry="19"/><rect x="378" y="263" width="4" height="9"/>
+          </g>
+          <g>
+            <rect x="228" y="176" width="34" height="30" rx="2" fill="#e8ddc6"/>
+            <polygon points="225,178 245,160 265,178" fill="#b25b38"/>
+            <rect x="240" y="190" width="9" height="16" rx="1" fill="#6b4a33"/>
+            <rect x="268" y="186" width="26" height="22" rx="2" fill="#ded2b6"/>
+            <polygon points="266,188 281,174 296,188" fill="#a35434"/>
+            <rect x="206" y="188" width="18" height="20" rx="2" fill="#e2d6ba"/>
+            <polygon points="204,190 215,179 226,190" fill="#b25b38"/>
+            <rect x="248" y="146" width="10" height="32" fill="#e8ddc6"/>
+            <polygon points="246,148 253,138 260,148" fill="#8f4c30"/>
+          </g>
+        </svg>
+        <div class="float-card fc-1"><span>🫒</span><div><b>Olio EVO Chianti</b><small>Greve in Chianti (FI)</small></div></div>
+        <div class="float-card fc-2"><span>📯</span><div><b data-i18n="float2_t">Consegna a Solanas</b><small data-i18n="float2_s">via Poste Italiane</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statsband">
+    <div class="statsband-inner">
+      <div class="stat"><b>6</b><span data-i18n="stat1">produttori fondatori</span></div>
+      <div class="stat"><b>8</b><span data-i18n="stat2">prodotti a catalogo</span></div>
+      <div class="stat"><b>6</b><span data-i18n="stat3">reti di consegna</span></div>
+      <div class="stat"><b>100%</b><span data-i18n="stat4">CAP italiani coperti</span></div>
+    </div>
+  </section>
+
+  <main>
+    <section id="catalogo">
+      <div class="section-head">
+        <div class="section-kicker" data-i18n="cat_kicker">Catalogo</div>
+        <h2 data-i18n="cat_h2">Il banco del mercato</h2>
+        <p data-i18n="cat_p">Selezione diretta dai produttori, senza intermediari.</p>
+      </div>
+      <div class="cats" id="cats"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="how">
+      <div class="section-head light">
+        <div class="section-kicker" data-i18n="how_kicker">Logistica</div>
+        <h2 data-i18n="how_h2">La spedizione che ragiona</h2>
+        <p data-i18n="how_p">Per ogni ordine, Bottega instrada il pacco sul corriere che copre davvero la tua zona.</p>
+      </div>
+      <div class="how-grid">
+        <div class="how-card">
+          <div class="how-ico">📯</div>
+          <h3 data-i18n="how1_t">Ultimo miglio, ovunque</h3>
+          <p data-i18n="how1_p">Frazioni, isole, montagna: dove gli espressi non arrivano, il pacco viaggia con Poste Italiane — come fa Amazon a Solanas, in Sardegna.</p>
+        </div>
+        <div class="how-card">
+          <div class="how-ico">❄️</div>
+          <h3 data-i18n="how2_t">Catena del freddo</h3>
+          <p data-i18n="how2_p">Formaggi d'alpeggio, ortaggi appena raccolti: i freschi viaggiano solo su furgoni refrigerati 0–4°C. Se la zona non è coperta, te lo diciamo prima.</p>
+        </div>
+        <div class="how-card">
+          <div class="how-ico">🚲</div>
+          <h3 data-i18n="how3_t">Filiera corta km0</h3>
+          <p data-i18n="how3_p">Se produttore e cliente sono nella stessa provincia, consegniamo in giornata con la rete locale — al costo più basso possibile.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="vendors-sec">
+      <div class="section-head">
+        <div class="section-kicker" data-i18n="ven_kicker">Produttori</div>
+        <h2 data-i18n="ven_h2">I volti dietro ai prodotti</h2>
+        <p data-i18n="ven_p">Ogni bottega è una famiglia, un laboratorio, un pezzo d'Italia.</p>
+      </div>
+      <div class="vendors-grid" id="vendors"></div>
+    </section>
+
+    <section class="sell-banner">
+      <div>
+        <div class="section-kicker" style="color:var(--terra)" data-i18n="sb_kicker">Per produttori</div>
+        <h2 data-i18n="sb_h2">Sei un agricoltore o un artigiano?</h2>
+        <p data-i18n="sb_p">Pubblica i tuoi prodotti in pochi minuti. Alla logistica pensa Bottega: ogni ordine viene instradato sul corriere più adatto alla destinazione — Poste dove gli espressi non arrivano, freddo per i freschi, km0 quando il cliente è vicino.</p>
+        <div class="steps">
+          <div class="step"><b data-i18n="step1_t">1 · Racconta</b><span data-i18n="step1_s">la tua azienda</span></div>
+          <div class="step"><b data-i18n="step2_t">2 · Carica</b><span data-i18n="step2_s">i prodotti</span></div>
+          <div class="step"><b data-i18n="step3_t">3 · Vendi</b><span data-i18n="step3_s">in tutta Italia</span></div>
+        </div>
+      </div>
+      <button class="btn terra big" id="sellBtn2" data-i18n="sb_btn">Apri la tua bottega →</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <div class="foot-col brandcol">
+        <div class="brand"><span class="brand-mark">B</span><span class="brand-text" style="color:var(--crema)">Bottega</span></div>
+        <p data-i18n="foot_p">Il marketplace che porta i borghi d'Italia a casa tua, con la logistica giusta per ogni territorio.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot_buy">Comprare</h4>
+        <a href="#catalogo" data-i18n="foot_buy1">Catalogo</a><a href="#" data-i18n="foot_buy2">Come funziona</a><a href="#" data-i18n="foot_buy3">Spedizioni</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot_sell">Vendere</h4>
+        <a href="#" data-i18n="foot_sell1">Apri la tua bottega</a><a href="#" data-i18n="foot_sell2">Commissioni</a><a href="#" data-i18n="foot_sell3">Logistica</a>
+      </div>
+      <div class="foot-col">
+        <h4>Bottega</h4>
+        <a href="#" data-i18n="foot_co1">Chi siamo</a><a href="#" data-i18n="foot_co2">Contatti</a><a href="#" data-i18n="foot_co3">Investitori</a>
+      </div>
+    </div>
+    <div class="foot-base" data-i18n="foot_base">© 2026 Bottega — MVP dimostrativo. Routing corrieri, catalogo e checkout funzionanti.</div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <h2 data-i18n="drawer_h2">Il tuo carrello</h2>
+      <button class="close-x" id="closeDrawer">×</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
